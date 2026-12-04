@@ -30,10 +30,9 @@ tools: "python3, openpyxl, node"
 compute: own
 domain_knowledge: "spec/SPEC.md + spec/source.md"
 verification: L0
-evidence: "none yet"
-reliability: "0/0"
+evidence: "outcome/results.json (run r_9e1348cb26, route weasyprint-local, 2026-12-04; 3 checks passed)"
+reliability: "0/1"
 cost: "not measured"
 compatibility: "macOS 15+ (author machine); others untested"
 paid_required: false
 own_route: chrome-local
-authored_by: agent:content

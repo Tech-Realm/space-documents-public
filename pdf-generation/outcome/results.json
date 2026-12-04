@@ -3,7 +3,7 @@
     "at": "2026-12-04",
     "cost": {
       "api_usd": null,
-      "compute_secs_avg": 8.44
+      "compute_secs_avg": 5.3
     },
     "env": "darwin-a8f040c2",
     "failed": [],
@@ -16,18 +16,36 @@
         "route": "chrome-local",
         "run": "r_82ec87be06",
         "secs": 8.44
+      },
+      {
+        "at": "2026-12-04T10:32:25",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_27fa7b5b5e",
+        "secs": 3.64
+      },
+      {
+        "at": "2026-12-04T10:32:28",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_d97a088477",
+        "secs": 3.83
       }
     ],
     "inputs": "default",
     "ok": true,
     "passed": 3,
     "reliability": {
-      "ok": 1,
-      "total": 1
+      "ok": 3,
+      "total": 3
     },
     "route": "chrome-local",
-    "run": "r_82ec87be06",
-    "secs": 8.44,
+    "run": "r_d97a088477",
+    "secs": 3.83,
     "total": 3
   }
 }

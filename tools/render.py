@@ -168,10 +168,14 @@ def to_pdf(html_path, pdf_path, html_text, workdir):
     chrome = find_chrome()
     if not chrome:
         raise SystemExit("no PDF engine: install WeasyPrint or Google Chrome/Chromium")
-    subprocess.run([chrome, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--no-first-run",
+    _r = subprocess.run([chrome, "--headless=new", "--disable-gpu", "--disable-crash-reporter", "--no-sandbox", "--no-pdf-header-footer", "--no-first-run",
                     "--print-to-pdf=" + pdf_path, "--virtual-time-budget=8000",
                     "file://" + html_path.replace(" ", "%20")],
-                   check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=120)
+                   stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True, timeout=120)
+    # macOS headless Chrome can crash at teardown after writing the PDF: accept it when the file is there
+    if _r.returncode != 0 and not (os.path.exists(pdf_path) and os.path.getsize(pdf_path) > 0):
+        sys.stderr.write(_r.stderr[-2000:])
+        raise SystemExit("chrome exited %d and wrote no PDF" % _r.returncode)
     return "chrome"
 
 

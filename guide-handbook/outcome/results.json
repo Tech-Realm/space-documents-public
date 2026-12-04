@@ -3,7 +3,7 @@
     "at": "2026-12-04",
     "cost": {
       "api_usd": null,
-      "compute_secs_avg": 7.43
+      "compute_secs_avg": 5.98
     },
     "env": "darwin-a8f040c2",
     "failed": [],
@@ -25,18 +25,27 @@
         "route": "chrome-local",
         "run": "r_a7a3f25112",
         "secs": 12.27
+      },
+      {
+        "at": "2026-12-04T10:32:24",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_7325d51169",
+        "secs": 3.09
       }
     ],
     "inputs": "default",
     "ok": true,
     "passed": 3,
     "reliability": {
-      "ok": 2,
-      "total": 2
+      "ok": 3,
+      "total": 3
     },
     "route": "chrome-local",
-    "run": "r_a7a3f25112",
-    "secs": 12.27,
+    "run": "r_7325d51169",
+    "secs": 3.09,
     "total": 3
   }
 }

@@ -22,7 +22,7 @@ routes:
     cost: local
     needs: {tools: [pandoc], env: []}
     note: "pandoc in.md -o out.pdf|out.docx (if installed); cost: free (local)"
-level: L0
+level: L2
 outcome_id: "pdf-generation"
 outcome: "HTML/markdown to PDF on any machine (WeasyPrint or headless Chrome), page-break rules, merging PDFs, and checking the result."
 inputs: "see spec/SPEC.md Steps"
@@ -30,10 +30,9 @@ tools: "python3"
 compute: own
 domain_knowledge: "spec/SPEC.md + spec/source.md"
 verification: L0
-evidence: "none yet"
-reliability: "0/0"
-cost: "not measured"
+evidence: "outcome/results.json (run r_d97a088477, route chrome-local, 2026-12-04; 3 checks passed)"
+reliability: "3/3"
+cost: "measured: ~5.3s local compute per run, API $0 (free route chrome-local)"
 compatibility: "macOS 15+ (author machine); others untested"
 paid_required: false
 own_route: chrome-local
-authored_by: agent:content

@@ -25,9 +25,13 @@ def main(a):
         if not chrome:
             print("no Chrome/Chromium found", file=sys.stderr)
             return 1
-        subprocess.run([chrome, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--no-first-run",
+        _r = subprocess.run([chrome, "--headless=new", "--disable-gpu", "--disable-crash-reporter", "--no-sandbox", "--no-pdf-header-footer", "--no-first-run",
                         "--print-to-pdf=" + dst, "--virtual-time-budget=8000", "file://" + src.replace(" ", "%20")],
-                       check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=120)
+                       stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True, timeout=120)
+        # macOS headless Chrome can crash at teardown after writing the PDF: accept it when the file is there
+        if _r.returncode != 0 and not (os.path.exists(dst) and os.path.getsize(dst) > 0):
+            sys.stderr.write(_r.stderr[-2000:])
+            raise SystemExit("chrome exited %d and wrote no PDF" % _r.returncode)
     print("PDF:", dst)
     return 0 if os.path.exists(dst) else 1
 
