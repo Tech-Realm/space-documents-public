@@ -3,7 +3,7 @@
     "at": "2026-12-04",
     "cost": {
       "api_usd": null,
-      "compute_secs_avg": 8.97
+      "compute_secs_avg": 9.45
     },
     "env": "darwin-a8f040c2",
     "failed": [],
@@ -34,18 +34,72 @@
         "route": "chrome-local",
         "run": "r_b45b0ddaba",
         "secs": 10.99
+      },
+      {
+        "at": "2026-12-04T17:56:38",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_1f74e3e384",
+        "secs": 13.1
+      },
+      {
+        "at": "2026-12-04T17:56:47",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_e8378d9802",
+        "secs": 8.77
+      },
+      {
+        "at": "2026-12-04T17:56:53",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_94fcdb9466",
+        "secs": 6.83
+      },
+      {
+        "at": "2026-12-04T18:08:17",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_f2e5a6797c",
+        "secs": 10.1
+      },
+      {
+        "at": "2026-12-04T18:08:24",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_5104c9209d",
+        "secs": 7.23
+      },
+      {
+        "at": "2026-12-04T18:08:36",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_90e606cc7b",
+        "secs": 12.09
       }
     ],
     "inputs": "default",
     "ok": true,
     "passed": 3,
     "reliability": {
-      "ok": 3,
-      "total": 3
+      "ok": 9,
+      "total": 9
     },
     "route": "chrome-local",
-    "run": "r_b45b0ddaba",
-    "secs": 10.99,
+    "run": "r_90e606cc7b",
+    "secs": 12.09,
     "total": 3
   }
 }
