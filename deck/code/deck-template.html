@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{{TITLE}}</title>
+<style>
+@page { size: 13.333in 7.5in; margin: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; background: #0e1014; color: #f2f2f2; }
+section { width: 13.333in; height: 7.5in; box-sizing: border-box; padding: 0.8in 1in; break-after: page; display: flex; flex-direction: column; justify-content: center; }
+section:last-child { break-after: auto; }
+h1 { font-size: 54pt; margin: 0 0 .25in; letter-spacing: -1px; } h2 { font-size: 34pt; margin: 0 0 .3in; color: #7aa2ff; }
+p, li { font-size: 22pt; line-height: 1.4; color: #d6d8de; } .kicker { font-size: 14pt; letter-spacing: 4px; color: #7aa2ff; text-transform: uppercase; }
+.big { font-size: 96pt; font-weight: 700; color: #fff; margin: 0; }
+</style></head><body>
+<section><div class="kicker">{{KICKER}}</div><h1>{{TITLE}}</h1><p>{{SUBTITLE}}</p></section>
+<section><h2>The problem</h2><p>{{PROBLEM}}</p></section>
+<section><h2>What we built</h2><ul>{{SOLUTION_ITEMS}}</ul></section>
+<section><h2>Proof</h2><p class="big">{{PROOF_NUMBER}}</p><p>{{PROOF_TEXT}}</p></section>
+<section><h2>Next</h2><p>{{ASK}}</p></section>
+</body></html>

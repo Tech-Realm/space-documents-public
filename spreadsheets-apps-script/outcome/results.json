@@ -1,0 +1,35 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 1.23
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [
+      "webapp-ping"
+    ],
+    "history": [
+      {
+        "at": "2026-12-04T10:11:38",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": false,
+        "route": "weasyprint-local",
+        "run": "r_9e1348cb26",
+        "secs": 1.23
+      }
+    ],
+    "inputs": "default",
+    "ok": false,
+    "passed": 3,
+    "reliability": {
+      "ok": 0,
+      "total": 1
+    },
+    "route": "weasyprint-local",
+    "run": "r_9e1348cb26",
+    "secs": 1.23,
+    "total": 4
+  }
+}

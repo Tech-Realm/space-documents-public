@@ -1,0 +1,8 @@
+checks:
+  - name: html-to-pdf
+    run: "mkdir -p outcome/out && python3 ../tools/html2pdf.py outcome/fixtures/two-pages.html outcome/out/a.pdf"
+    timeout: 120
+  - name: two-pages
+    run: "python3 ../tools/check_doc.py outcome/out/a.pdf --pages 2:2 --expect 'Page two'"
+  - name: merge
+    run: "python3 code/merge_pdfs.py outcome/out/m.pdf outcome/out/a.pdf outcome/out/a.pdf && python3 ../tools/check_doc.py outcome/out/m.pdf --pages 4:4"

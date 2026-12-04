@@ -1,0 +1,39 @@
+name: brief
+version: 1.0.0
+category: documents-research
+summary: "One-to-two page event or project brief (what, when, run of day, what to test, contacts) as PDF."
+needs: {env: [], tools: [python3, chrome]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own spec and code (Waleed / TechRealm), MIT"
+status: tested
+proven: true
+public_candidate: true
+routes:
+  - id: chrome-local
+    cost: local
+    needs: {tools: [python3], env: []}
+    note: "python3 ../tools/render.py / html2pdf.py with headless Chrome or Chromium (found by render.py find_chrome; check fails clearly if none); cost: free (local)"
+  - id: weasyprint-local
+    cost: local
+    needs: {tools: [python3, weasyprint], env: []}
+    note: "pip install weasyprint; render.py uses it automatically (keeps page-number footer); cost: free (local)"
+  - id: pandoc-local
+    cost: local
+    needs: {tools: [pandoc], env: []}
+    note: "pandoc in.md -o out.pdf|out.docx (if installed); cost: free (local)"
+level: L2
+outcome_id: "brief"
+outcome: "One-to-two page event or project brief (what, when, run of day, what to test, contacts) as PDF."
+inputs: "see spec/SPEC.md Steps"
+tools: "python3, chrome"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+verification: L0
+evidence: "outcome/results.json (run r_39b469019e, route chrome-local, 2026-12-04; 3 checks passed)"
+reliability: "1/1"
+cost: "measured: ~2.53s local compute per run, API $0 (free route chrome-local)"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: chrome-local
+authored_by: agent:content

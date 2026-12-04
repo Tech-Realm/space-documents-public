@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Certificate</title>
+<style>
+@page { size: A4 landscape; margin: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #14161d; }
+.sheet { width: 297mm; height: 210mm; box-sizing: border-box; padding: 16mm; position: relative; overflow: hidden; }
+.frame { position: absolute; inset: 9mm; border: 2.5px solid #3b54e6; border-radius: 4px; }
+.frame::after { content: ""; position: absolute; inset: 3mm; border: 1px solid #1e2c86; opacity: .35; }
+.brand { text-align: center; font-weight: 700; font-size: 20pt; letter-spacing: -0.5px; margin-top: 8mm; }
+.brand b { color: #3b54e6; }
+h1 { text-align: center; font-size: 34pt; letter-spacing: 6px; margin: 8mm 0 0; color: #1e2c86; }
+h2 { text-align: center; font-size: 13pt; letter-spacing: 7px; margin: 2mm 0 8mm; color: #3b54e6; font-weight: 500; }
+.pre { text-align: center; font-size: 11pt; color: #555; }
+.name { text-align: center; font-family: "Snell Roundhand", "Brush Script MT", cursive; font-size: 40pt; margin: 4mm 0; }
+.body { text-align: center; max-width: 190mm; margin: 0 auto; font-size: 11.5pt; line-height: 1.6; }
+.foot { position: absolute; left: 30mm; right: 30mm; bottom: 26mm; display: flex; justify-content: space-between; align-items: flex-end; }
+.sig { width: 70mm; text-align: center; }
+.ink { font-family: "Snell Roundhand", "Brush Script MT", cursive; font-size: 22pt; }
+.ln { border-top: 1px solid #14161d; margin: 1mm 0 1.5mm; }
+.who { font-size: 10pt; font-weight: 600; } .role { font-size: 8.5pt; letter-spacing: 2px; color: #555; }
+</style></head><body><div class="sheet"><div class="frame"></div>
+<div class="brand">{{ISSUER_A}}<b>{{ISSUER_B}}</b></div>
+<h1>CERTIFICATE</h1><h2>{{KIND}}</h2>
+<div class="pre">This certificate is proudly presented to</div>
+<div class="name">{{RECIPIENT}}</div>
+<div class="body">{{BODY}}</div>
+<div class="foot">
+  <div class="sig"><div class="ink">{{SIGNATORY}}</div><div class="ln"></div><div class="who">{{SIGNATORY}}</div><div class="role">{{SIGNATORY_ROLE}}</div></div>
+  <div class="sig"><div class="who" style="font-size:13pt">{{DATE}}</div><div class="ln"></div><div class="role">DATE</div></div>
+</div></div></body></html>
