@@ -7,9 +7,9 @@ A crisp one-page landscape certificate with the right recipient, date and signat
 ## Steps
 
 1. Copy `code/certificate.html`; fill RECIPIENT, BODY, SIGNATORY, ROLE, DATE (use &nbsp; between words of the name so the script font doesn't wrap).
-2. `python3 ../tools/fill.py code/certificate.html values.json out/certificate.html`.
-3. `python3 ../tools/html2pdf.py out/certificate.html out/certificate.pdf`.
-4. `python3 ../tools/check_doc.py out/certificate.pdf --pages 1:1`; preview: `qlmanage -t -s 1600 -o . out/certificate.pdf` (macOS).
+2. `python3 _shared/tools/fill.py code/certificate.html values.json out/certificate.html`.
+3. `python3 _shared/tools/html2pdf.py out/certificate.html out/certificate.pdf`.
+4. `python3 _shared/tools/check_doc.py out/certificate.pdf --pages 1:1`; preview: `qlmanage -t -s 1600 -o . out/certificate.pdf` (macOS).
 5. For a jointly issued certificate add a second signature block; otherwise keep one signature + date.
 
 ## Edge cases

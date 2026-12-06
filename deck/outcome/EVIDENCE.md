@@ -7,12 +7,12 @@ Recorded by `lp pack check` in the TechRealm sandbox (lp 1.0.7). Re-run it yours
 ```yaml
 checks:
   - name: fill
-    run: "mkdir -p outcome/out && python3 ../tools/fill.py code/deck-template.html outcome/fixtures/deck.json outcome/out/deck.html"
+    run: "mkdir -p outcome/out && python3 _shared/tools/fill.py code/deck-template.html outcome/fixtures/deck.json outcome/out/deck.html"
   - name: pdf
-    run: "python3 ../tools/html2pdf.py outcome/out/deck.html outcome/out/deck.pdf"
+    run: "python3 _shared/tools/html2pdf.py outcome/out/deck.html outcome/out/deck.pdf"
     timeout: 120
   - name: one-page-per-slide
-    run: "python3 ../tools/check_doc.py outcome/out/deck.pdf --pages 5:5 --expect 'Booking in one tap'"
+    run: "python3 _shared/tools/check_doc.py outcome/out/deck.pdf --pages 5:5 --expect 'Booking in one tap'"
 ```
 
 ## Version 1.0.0: 10 of 10 recorded runs passed

@@ -1,8 +1,8 @@
 checks:
   - name: fill
-    run: "mkdir -p outcome/out && python3 ../tools/fill.py code/brief-template.md outcome/fixtures/brief.json outcome/out/brief.md"
+    run: "mkdir -p outcome/out && python3 _shared/tools/fill.py code/brief-template.md outcome/fixtures/brief.json outcome/out/brief.md"
   - name: render
-    run: "python3 ../tools/render.py outcome/out/brief.md --css ../templates/plain.css"
+    run: "python3 _shared/tools/render.py outcome/out/brief.md --css _shared/templates/plain.css"
     timeout: 180
   - name: check-pdf
-    run: "python3 ../tools/check_doc.py outcome/out/brief.pdf --pages 1:4 --expect 'When and where'"
+    run: "python3 _shared/tools/check_doc.py outcome/out/brief.pdf --pages 1:4 --expect 'When and where'"

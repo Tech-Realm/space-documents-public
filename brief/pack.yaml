@@ -13,7 +13,7 @@ routes:
   - id: chrome-local
     cost: local
     needs: {tools: [python3], env: []}
-    note: "python3 ../tools/render.py / html2pdf.py with headless Chrome or Chromium (found by render.py find_chrome; check fails clearly if none); cost: free (local)"
+    note: "python3 _shared/tools/render.py / html2pdf.py with headless Chrome or Chromium (found by render.py find_chrome; check fails clearly if none); cost: free (local)"
   - id: weasyprint-local
     cost: local
     needs: {tools: [python3, weasyprint], env: []}

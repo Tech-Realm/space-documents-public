@@ -7,7 +7,7 @@ A brief someone can read in two minutes and know where to be, what to do and how
 ## Steps
 
 1. Fill `code/brief-template.md` (WHAT, WHEN, RUN_ROWS, TODO_ITEMS, CONTACTS).
-2. Render with `../tools/render.py` and check `--pages 1:4`.
+2. Render with `_shared/tools/render.py` and check `--pages 1:4`.
 3. Send the brief to the owner to share; contacts are roles or links, not private numbers.
 
 ## Edge cases

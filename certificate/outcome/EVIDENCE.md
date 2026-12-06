@@ -7,12 +7,12 @@ Recorded by `lp pack check` in the TechRealm sandbox (lp 1.0.7). Re-run it yours
 ```yaml
 checks:
   - name: fill
-    run: "mkdir -p outcome/out && python3 ../tools/fill.py code/certificate.html outcome/fixtures/certificate.json outcome/out/certificate.html"
+    run: "mkdir -p outcome/out && python3 _shared/tools/fill.py code/certificate.html outcome/fixtures/certificate.json outcome/out/certificate.html"
   - name: pdf
-    run: "python3 ../tools/html2pdf.py outcome/out/certificate.html outcome/out/certificate.pdf"
+    run: "python3 _shared/tools/html2pdf.py outcome/out/certificate.html outcome/out/certificate.pdf"
     timeout: 120
   - name: one-page
-    run: "python3 ../tools/check_doc.py outcome/out/certificate.pdf --pages 1:1 --expect CERTIFICATE --expect 'Alex Founder'"
+    run: "python3 _shared/tools/check_doc.py outcome/out/certificate.pdf --pages 1:1 --expect CERTIFICATE --expect 'Alex Founder'"
 rubric:
   - "Name spelled exactly as given"
   - "One page, nothing cut off at the edges"

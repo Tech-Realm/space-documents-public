@@ -1,0 +1,27 @@
+/* plain.css: neutral, printable document style (A4, light). Generic: no brand. */
+:root { --ink:#16181d; --mute:#5b616e; --line:#d9dce3; --accent:#2f5bea; --soft:#f4f6fa; }
+@page { size: A4; margin: 18mm 18mm 20mm; @bottom-center { content: "Page " counter(page) " of " counter(pages); font: 9pt Helvetica, Arial, sans-serif; color: #5b616e; } }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; color: var(--ink); font: 10.5pt/1.55 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+h1 { font-size: 22pt; line-height: 1.2; margin: 0 0 6mm; letter-spacing: -0.3px; }
+h2 { font-size: 14pt; margin: 8mm 0 3mm; padding-bottom: 1.5mm; border-bottom: 1.5px solid var(--accent); break-after: avoid; }
+h3 { font-size: 11.5pt; margin: 5mm 0 2mm; break-after: avoid; }
+p, li { orphans: 3; widows: 3; }
+a { color: var(--accent); text-decoration: none; }
+table { width: 100%; border-collapse: collapse; margin: 3mm 0 5mm; font-size: 9.5pt; break-inside: auto; }
+th, td { border: 1px solid var(--line); padding: 2mm 2.5mm; vertical-align: top; text-align: left; }
+th { background: var(--soft); font-weight: 600; }
+tr { break-inside: avoid; }
+blockquote { margin: 4mm 0; padding: 3mm 4mm; border-left: 3px solid var(--accent); background: var(--soft); }
+blockquote p { margin: 0; }
+code { font: 9pt Menlo, Consolas, monospace; background: var(--soft); padding: 0 1mm; border-radius: 2px; }
+pre { background: var(--soft); padding: 3mm; border-radius: 3px; white-space: pre-wrap; }
+img { max-width: 100%; max-height: 215mm; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 6mm 0; }
+.page-container { break-inside: auto; }
+.page-break { break-after: page; }            /* ONE break rule only: two rules made blank pages in Chrome */
+.page-break:last-child { break-after: auto; }
+.cover { height: 257mm; display: flex; align-items: center; justify-content: center; text-align: center; }
+.muted { color: var(--mute); }
+.right { text-align: right; }

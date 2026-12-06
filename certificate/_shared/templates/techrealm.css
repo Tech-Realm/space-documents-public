@@ -1,0 +1,90 @@
+/*
+  TECHREALM CSS
+  (FINAL CORRECTED VERSION with Absolute Positioning for Title Page)
+*/
+
+:root {
+  /* ... All your variables are correct and unchanged ... */
+  --bg-color: #0B0C0F;
+  --primary-text-color: #FFFFFF;
+  --accent-color: #4D7CFE;
+  --secondary-text-color: #CCCCCC;
+  --heading-color: #FFFFFF;
+  --border-color: #4D7CFE;
+  --table-bg-color: #111214;
+  --base-font: "Helvetica", "Arial", sans-serif;
+  --heading-font: "Helvetica", "Arial", sans-serif;
+  --base-font-size: 1rem;
+  --heading-line-height: 1.3;
+  --base-line-height: 1.6;
+  --padding-base: 1rem;
+  --radius-base: 8px;
+  --transition-speed: 0.3s;
+}
+
+/* ---------- PDF & Print Styling ---------- */
+@page {
+  size: A4;
+  margin: 20mm;
+  background: var(--bg-color);
+
+  @bottom-center {
+    content: "Page " counter(page) " of " counter(pages);
+    font-family: var(--base-font);
+    font-size: 0.8rem;
+    color: var(--secondary-text-color);
+    vertical-align: bottom;
+    padding-bottom: 5mm;
+  }
+}
+
+/* ... All other styles for body, headings, tables, etc., are correct and unchanged ... */
+html { background: var(--bg-color); color: var(--primary-text-color); font-size: 100%; line-height: var(--base-line-height); font-family: var(--base-font); }
+body { margin: 0; padding: 0; background: var(--bg-color); color: var(--primary-text-color); }
+h1, h2, h3, h4, h5, h6 { font-family: var(--heading-font); line-height: var(--heading-line-height); margin-top: 1.2em; margin-bottom: 0.5em; color: var(--heading-color); }
+h1 { font-size: 2em; font-weight: bold; } h2 { font-size: 1.6em; font-weight: bold; } h3 { font-size: 1.3em; font-weight: bold; } h4, h5, h6 { font-size: 1.1em; font-weight: normal; }
+p { margin: 0 0 1em; color: var(--primary-text-color); font-size: var(--base-font-size); line-height: var(--base-line-height); }
+strong, b { font-weight: bold; } em, i { font-style: italic; }
+blockquote { margin: 1em 0; padding: 0.8em var(--padding-base); background-color: #1B1C1F; border-left: 4px solid var(--accent-color); border-radius: var(--radius-base); color: var(--secondary-text-color); }
+a { color: var(--accent-color); text-decoration: none; transition: color var(--transition-speed); } a:hover { color: #809CFE; }
+hr { border: none; border-top: 1px solid #2A2B2F; margin: 2em 0; }
+img { display: block; max-width: 100%; max-height: 215mm; margin: 1em auto; border-radius: var(--radius-base); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5); border: 1px solid var(--border-color); }
+table { width: 100%; border-collapse: collapse; margin-bottom: 1.5em; background-color: var(--table-bg-color); border-radius: var(--radius-base); overflow: hidden; border: 1px solid var(--border-color); }
+thead { background-color: #1B1C1F; }
+thead th { text-align: left; padding: 0.75em; color: var(--primary-text-color); border-bottom: 2px solid var(--border-color); border-left: 1px solid var(--border-color); }
+tbody td { padding: 0.75em; border-bottom: 1px solid #2B2C2F; border-left: 1px solid var(--border-color); }
+tbody tr:last-child td { border-bottom: none; }
+.page-break { break-after: page; }
+
+/*
+  ======================================================================
+  [ THE FIX IS HERE ]
+  This new method is much more reliable for PDF page generation.
+  ======================================================================
+*/
+.page-container {
+  page-break-inside: avoid;
+  break-inside: avoid;
+  position: relative; /* Essential for the child's positioning */
+}
+.cover { height: 247mm; } /* full-page height only for the centered logo/cover page */
+
+.title-page-image-wrapper {
+  /* Use absolute positioning to force the element into the center */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* This perfectly centers the element */
+  width: 100%; /* Ensure the wrapper takes up space */
+  text-align: center; /* Center the image within the wrapper */
+}
+
+.title-page-image-wrapper img {
+  display: inline-block; /* Required for centering inside the wrapper */
+  max-width: 80% !important;      /* Make the logo large */
+  border: none !important;        /* Remove the default border */
+  box-shadow: none !important;    /* Remove the default shadow */
+}/*
+
+/* print the dark theme in PDF (Chrome/WeasyPrint) */
+html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }

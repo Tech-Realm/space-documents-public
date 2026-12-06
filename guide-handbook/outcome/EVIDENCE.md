@@ -7,12 +7,12 @@ Recorded by `lp pack check` in the TechRealm sandbox (lp 1.0.7). Re-run it yours
 ```yaml
 checks:
   - name: fill
-    run: "mkdir -p outcome/out && python3 ../tools/fill.py code/guide-template.md outcome/fixtures/guide.json outcome/out/guide.md"
+    run: "mkdir -p outcome/out && python3 _shared/tools/fill.py code/guide-template.md outcome/fixtures/guide.json outcome/out/guide.md"
   - name: render
-    run: "python3 ../tools/render.py outcome/out/guide.md --css ../templates/plain.css"
+    run: "python3 _shared/tools/render.py outcome/out/guide.md --css _shared/templates/plain.css"
     timeout: 180
   - name: check-pdf
-    run: "python3 ../tools/check_doc.py outcome/out/guide.pdf --pages 1:20 --expect 'Everyday tasks'"
+    run: "python3 _shared/tools/check_doc.py outcome/out/guide.pdf --pages 1:20 --expect 'Everyday tasks'"
 rubric:
   - "A first-time user can do each task from the text alone"
 ```

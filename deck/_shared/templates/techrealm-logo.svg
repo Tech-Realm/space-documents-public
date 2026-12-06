@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 150" font-family="Helvetica, Arial, sans-serif">
+  <g transform="translate(280,70)" text-anchor="middle">
+    <text font-size="62" font-weight="700" letter-spacing="-1">
+      <tspan fill="#FFFFFF">Tech</tspan><tspan fill="#4D7CFE">Realm</tspan>
+    </text>
+  </g>
+  <g transform="translate(280,118)" text-anchor="middle">
+    <text font-size="17" letter-spacing="7" fill="#CCCCCC">PAKISTAN</text>
+  </g>
+  <rect x="150" y="133" width="260" height="2" rx="1" fill="#4D7CFE" opacity="0.5"/>
+</svg>
