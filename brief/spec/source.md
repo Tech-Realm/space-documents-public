@@ -1,0 +1,1 @@
+Pattern from the 1day.gg event brief rendered with the TechRealm kit (sections: what it is, the build event, run of the day, the platform, what to test, reporting bugs/contacts). Content here is generic.

@@ -1,0 +1,8 @@
+checks:
+  - name: convert
+    run: "mkdir -p outcome/out && python3 code/md2docx.py outcome/fixtures/handover.md outcome/out/handover.docx --title 'Handover Notes'"
+  - name: validate
+    run: "python3 code/check_docx.py outcome/out/handover.docx 'Where things are' 'Confirm the domain resolves.'"
+    expect_stdout: "docx ok"
+  - name: textutil-readback
+    run: "command -v textutil >/dev/null || exit 0; textutil -convert txt -stdout outcome/out/handover.docx | grep -q 'Where things are'"

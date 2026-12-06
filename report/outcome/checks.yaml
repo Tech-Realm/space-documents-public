@@ -1,0 +1,11 @@
+checks:
+  - name: fill
+    run: "mkdir -p outcome/out && python3 ../tools/fill.py code/report-template.md outcome/fixtures/report.json outcome/out/report.md"
+  - name: render
+    run: "python3 ../tools/render.py outcome/out/report.md --css ../templates/plain.css"
+    timeout: 180
+  - name: check-pdf
+    run: "python3 ../tools/check_doc.py outcome/out/report.pdf --pages 1:20 --expect Sources --expect 'Median mobile LCP'"
+rubric:
+  - "Every metric row has a source and date"
+  - "Recommendations follow from the findings"

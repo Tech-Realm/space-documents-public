@@ -1,0 +1,8 @@
+{
+  "TITLE": "Managed Website: Client Guide",
+  "INTRO": "This guide covers logging in, connecting your domain and the everyday tasks you can do yourself.",
+  "ACCESS": ["Open the admin URL we sent you and sign in with your email.", "Turn on two-factor sign-in on first login."],
+  "SETUP": ["Add the DNS record from the welcome email at your registrar.", "Wait for the SSL padlock (usually under 30 minutes)."],
+  "TASK_ROWS": "| Edit a page | Pages > open the page > Edit > Update |\n| Add a blog post | Posts > Add new > Publish |\n| Restore yesterday | Backups > pick a date > Restore |",
+  "HELP": "Reply to the welcome email with a screenshot and the page address."
+}

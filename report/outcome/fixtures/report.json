@@ -1,0 +1,11 @@
+{
+  "TITLE": "Weekly Site Report",
+  "AUDIENCE": "Acme Example Co.",
+  "DATE": "1 December 2026",
+  "PERIOD": "24 to 30 November 2026",
+  "SUMMARY": "Traffic grew, two pages are slow on mobile, one form bug was fixed.",
+  "METRIC_ROWS": "| Sessions | 1,240 | analytics export, 30 Nov |\n| Bookings | 37 | admin panel, 30 Nov |\n| Median mobile LCP | 3.1 s | Lighthouse run, 29 Nov |",
+  "FINDINGS": ["Sessions rose after the newsletter on 26 Nov.", "Services page LCP is above 2.5 s on mobile (hero image 1.8 MB)."],
+  "RECOMMENDATIONS": ["Compress the hero image to under 300 KB.", "Re-run Lighthouse after the change and compare."],
+  "SOURCES": ["Analytics CSV export (30 Nov)", "Lighthouse JSON (29 Nov)"]
+}

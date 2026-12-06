@@ -1,0 +1,114 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 6.4
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T10:11:33",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_82ec87be06",
+        "secs": 8.44
+      },
+      {
+        "at": "2026-12-04T10:32:25",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_27fa7b5b5e",
+        "secs": 3.64
+      },
+      {
+        "at": "2026-12-04T10:32:28",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_d97a088477",
+        "secs": 3.83
+      },
+      {
+        "at": "2026-12-04T17:56:58",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_cf9af19949",
+        "secs": 6.64
+      },
+      {
+        "at": "2026-12-04T17:57:03",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_b93fc611b3",
+        "secs": 5.21
+      },
+      {
+        "at": "2026-12-04T17:57:16",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_243dc8b564",
+        "secs": 13.0
+      },
+      {
+        "at": "2026-12-04T18:08:43",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_8bcb34ab7f",
+        "secs": 6.77
+      },
+      {
+        "at": "2026-12-04T18:08:48",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_513000f1cb",
+        "secs": 5.21
+      },
+      {
+        "at": "2026-12-04T18:08:56",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_0b1a118b94",
+        "secs": 7.65
+      },
+      {
+        "at": "2026-12-06T14:54:02",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "chrome-local",
+        "run": "r_e797716eca",
+        "secs": 3.6
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 3,
+    "reliability": {
+      "ok": 10,
+      "total": 10
+    },
+    "route": "chrome-local",
+    "run": "r_e797716eca",
+    "secs": 3.6,
+    "total": 3
+  }
+}

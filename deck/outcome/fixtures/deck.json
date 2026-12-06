@@ -1,0 +1,10 @@
+{
+  "KICKER": "Example Studio · Dec 2026",
+  "TITLE": "Booking in one tap",
+  "SUBTITLE": "How Acme moved bookings online in four weeks",
+  "PROBLEM": "Every booking was a phone call. Missed calls were missed customers.",
+  "SOLUTION_ITEMS": "<li>Live availability</li><li>Email confirmations</li><li>Admin panel</li>",
+  "PROOF_NUMBER": "37",
+  "PROOF_TEXT": "online bookings in the first week (admin panel, 30 Nov).",
+  "ASK": "Roll the same flow out to the second location in January."
+}

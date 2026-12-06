@@ -1,0 +1,9 @@
+id: documents-public
+title: "Documents (public packs)"
+category: documents-research
+category_title: "Documents & research"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the documents space: 8 reviewed public-candidate packs."
+license: MIT
+env: [SHEETS_WEBAPP_KEY, SHEETS_WEBAPP_URL]

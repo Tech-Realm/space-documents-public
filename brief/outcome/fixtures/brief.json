@@ -1,0 +1,8 @@
+{
+  "TITLE": "Example Build Day: Event Brief",
+  "WHAT": "A one-day build event where testers try the new platform and report bugs.",
+  "WHEN": "Sunday 6 December 2026, online.",
+  "RUN_ROWS": "| 10:00 | Kick-off and accounts |\n| 11:00 | Build session 1 |\n| 15:00 | Demos and bug triage |",
+  "TODO_ITEMS": ["Sign up and create a project", "Try every button on the dashboard", "Report anything broken with a screenshot"],
+  "CONTACTS": "Bug form: the link in the event chat. Organiser: the event chat host."
+}
