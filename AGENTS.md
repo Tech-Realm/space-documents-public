@@ -13,5 +13,5 @@ Each folder is a pack: read spec/SPEC.md, pick the first ready route in pack.yam
 6. Workflows: `lp workflow run documents-public/<pack>` runs each step and stops at the first failing check.
 7. Changes: edit, `lp pack bump <pack> patch -m "why"`, then `lp space sync` (or `lp pack propose` if you can't push).
 
-Packs: 7. Full list with goals: INDEX.md.
+Packs: 3. Full list with goals: INDEX.md.
 <!-- lp:generated:end -->

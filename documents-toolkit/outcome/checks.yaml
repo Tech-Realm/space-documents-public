@@ -1,0 +1,18 @@
+checks:
+  - {"name": "brief.fill", "run": "cd tools/brief && { mkdir -p outcome/out && python3 _shared/tools/fill.py code/brief-template.md outcome/fixtures/brief.json outcome/out/brief.md ; }"}
+  - {"name": "brief.render", "run": "cd tools/brief && { python3 _shared/tools/render.py outcome/out/brief.md --css _shared/templates/plain.css ; }", "timeout": 180}
+  - {"name": "brief.check-pdf", "run": "cd tools/brief && { python3 _shared/tools/check_doc.py outcome/out/brief.pdf --pages 1:4 --expect 'When and where' ; }"}
+  - {"name": "certificate.fill", "run": "cd tools/certificate && { mkdir -p outcome/out && python3 _shared/tools/fill.py code/certificate.html outcome/fixtures/certificate.json outcome/out/certificate.html ; }"}
+  - {"name": "certificate.pdf", "run": "cd tools/certificate && { python3 _shared/tools/html2pdf.py outcome/out/certificate.html outcome/out/certificate.pdf ; }", "timeout": 120}
+  - {"name": "certificate.one-page", "run": "cd tools/certificate && { python3 _shared/tools/check_doc.py outcome/out/certificate.pdf --pages 1:1 --expect CERTIFICATE --expect 'Alex Founder' ; }"}
+  - {"name": "deck.fill", "run": "cd tools/deck && { mkdir -p outcome/out && python3 _shared/tools/fill.py code/deck-template.html outcome/fixtures/deck.json outcome/out/deck.html ; }"}
+  - {"name": "deck.pdf", "run": "cd tools/deck && { python3 _shared/tools/html2pdf.py outcome/out/deck.html outcome/out/deck.pdf ; }", "timeout": 120}
+  - {"name": "deck.one-page-per-slide", "run": "cd tools/deck && { python3 _shared/tools/check_doc.py outcome/out/deck.pdf --pages 5:5 --expect 'Booking in one tap' ; }"}
+  - {"name": "guide-handbook.fill", "run": "cd tools/guide-handbook && { mkdir -p outcome/out && python3 _shared/tools/fill.py code/guide-template.md outcome/fixtures/guide.json outcome/out/guide.md ; }"}
+  - {"name": "guide-handbook.render", "run": "cd tools/guide-handbook && { python3 _shared/tools/render.py outcome/out/guide.md --css _shared/templates/plain.css ; }", "timeout": 180}
+  - {"name": "guide-handbook.check-pdf", "run": "cd tools/guide-handbook && { python3 _shared/tools/check_doc.py outcome/out/guide.pdf --pages 1:20 --expect 'Everyday tasks' ; }"}
+  - {"name": "report.fill", "run": "cd tools/report && { mkdir -p outcome/out && python3 _shared/tools/fill.py code/report-template.md outcome/fixtures/report.json outcome/out/report.md ; }"}
+  - {"name": "report.render", "run": "cd tools/report && { python3 _shared/tools/render.py outcome/out/report.md --css _shared/templates/plain.css ; }", "timeout": 180}
+  - {"name": "report.check-pdf", "run": "cd tools/report && { python3 _shared/tools/check_doc.py outcome/out/report.pdf --pages 1:20 --expect Sources --expect 'Median mobile LCP' ; }"}
+rubric:
+  - "Each tool's result is correct on a file of your own."
